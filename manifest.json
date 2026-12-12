@@ -1,0 +1,29 @@
+﻿{
+    "product":  "ASH Executor",
+    "version":  "2.0.0",
+    "target":  "version-70bb79661b974de9",
+    "files":  [
+                  {
+                      "path":  "ASHExecutor.exe",
+                      "size":  458752,
+                      "sha256":  "2472cb3daaef4915fdb6de983c41b98af8ba8fed4d99a90bcc6137330c44e367"
+                  },
+                  {
+                      "path":  "ASHDll.dll",
+                      "size":  9728,
+                      "sha256":  "f114c9f75d0ee8aeb1e770fbae3053d46c00fd5772683b8174700b3465b86716"
+                  },
+                  {
+                      "path":  "webview2.dll",
+                      "size":  195424,
+                      "sha256":  "37996d81f0f3a13e93549f74f722fce25d70b00e93e4a470c34b75d7231bfd1d"
+                  }
+              ],
+    "dirs":  [
+                 "bin",
+                 "autoexec",
+                 "scripts",
+                 "workspace",
+                 "modules"
+             ]
+}
