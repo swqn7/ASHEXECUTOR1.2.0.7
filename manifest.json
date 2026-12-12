@@ -5,8 +5,8 @@
     "files":  [
                   {
                       "path":  "ASHExecutor.exe",
-                      "size":  458752,
-                      "sha256":  "2472cb3daaef4915fdb6de983c41b98af8ba8fed4d99a90bcc6137330c44e367"
+                      "size":  551424,
+                      "sha256":  "678f1c143ac7a8cfb692baf1230228ac160430d8a31ceafdac5ae68f3077635c"
                   },
                   {
                       "path":  "ASHDll.dll",
