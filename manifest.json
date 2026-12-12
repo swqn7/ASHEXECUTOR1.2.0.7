@@ -1,12 +1,12 @@
-﻿{
+{
     "product":  "ASH Executor",
-    "version":  "1.0.42",
+    "version":  "1.0.43",
     "target":  "version-70bb79661b974de9",
     "files":  [
                   {
                       "path":  "ASHExecutor.exe",
-                      "size":  577024,
-                      "sha256":  "a4c557435faa0dcf6da9b980298b1955d004886ffdc8834e5d0aaa9e03765603"
+                      "size":  589824,
+                      "sha256":  "772648c72cd5b1e1614fe969c254ef5c9d03c9175d2dac432c5264931b9845b3"
                   },
                   {
                       "path":  "ASHDll.dll",
@@ -21,7 +21,7 @@
                   {
                       "path":  "VERSION.TXT",
                       "size":  14,
-                      "sha256":  "6996741c1c22c994de702b10560b992bd1160bd8b597a3833d2b42b03553cdfe"
+                      "sha256":  "fb24b62d46a0059284a2ec39c05f45600e3cd918ce81c3fa836a093253e02e94"
                   }
               ],
     "dirs":  [
