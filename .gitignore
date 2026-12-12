@@ -1,0 +1,5 @@
+# Cache do WebView2 criado ao lado do exe na primeira execucao.
+data/
+# Restos do auto-update (exe anterior e download em andamento).
+*.old
+ASHExecutor.update.exe
